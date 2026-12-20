@@ -1,0 +1,4 @@
+mode,width,block,area_rel,gates,critical_path_depth,g_NOT,g_AND,g_OR,g_XOR,g_MUX
+baseline,8,-,416,151,32,5,33,27,33,53
+v1_zero_clamp,8,4,542,210,30,6,79,32,35,58
+v2_latch_hold,8,4,526,202,30,6,71,32,35,58

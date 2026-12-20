@@ -1,0 +1,4 @@
+mode,ADD,SUB,AND,OR,XOR,SHL,SHR,CMP
+baseline,30,30,8,8,8,6,6,30
+v1_zero_clamp,26,26,14,14,14,11,11,26
+v2_latch_hold,26,26,14,14,14,6,6,26

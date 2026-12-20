@@ -1,0 +1,4 @@
+baseline       vektor=1048576 mismatch=0
+v1_zero_clamp  vektor=1048576 mismatch=0
+v2_latch_hold  vektor=1048576 mismatch=0
+total vektor=3145728, mismatch=0, waktu=73.6 s

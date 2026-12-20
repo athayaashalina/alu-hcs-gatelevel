@@ -1,0 +1,10 @@
+workload,mode,area_rel,gates,critical_path_depth,avg_gate_switching
+W1_Aritmetika,baseline,416,151,32,72.16
+W1_Aritmetika,v1_zero_clamp,542,210,30,65.5
+W1_Aritmetika,v2_latch_hold,526,202,30,70.59
+W2_Logika_Shift,baseline,416,151,32,73.43
+W2_Logika_Shift,v1_zero_clamp,542,210,30,54.39
+W2_Logika_Shift,v2_latch_hold,526,202,30,54.33
+W3_Campuran,baseline,416,151,32,76.53
+W3_Campuran,v1_zero_clamp,542,210,30,68.5
+W3_Campuran,v2_latch_hold,526,202,30,69.37

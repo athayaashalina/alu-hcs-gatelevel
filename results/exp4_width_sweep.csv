@@ -1,0 +1,10 @@
+width,mode,area_rel,gates,critical_path_depth
+4,baseline,232,87,24
+4,v1_zero_clamp,284,113,26
+4,v2_latch_hold,276,109,26
+8,baseline,416,151,32
+8,v1_zero_clamp,542,210,30
+8,v2_latch_hold,526,202,30
+16,baseline,784,279,48
+16,v1_zero_clamp,1058,404,34
+16,v2_latch_hold,1026,388,34
